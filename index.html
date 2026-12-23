@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Xindi Tong, Ph.D. student at Nanyang Technological University. Research in optimization, large language models, machine learning, AI agents, and parameter-efficient fine-tuning.">
+<meta name="author" content="Xindi Tong">
+<meta name="theme-color" content="#f7f8fa">
+<title>Xindi Tong | Academic Homepage</title>
+<link rel="canonical" href="https://phptong.github.io/">
+<style>
+:root {
+  color-scheme: light;
+  --ink:#142b3e; --muted:#536575; --accent:#176260; --accent-dark:#104b49;
+  --paper:#fff; --background:#f7f8fa; --line:#dce4e8; --soft:#e9f3f1;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;background:var(--background);color:var(--ink);font:16px/1.65 var(--sans)}
+a{color:var(--accent-dark);text-underline-offset:3px}
+a:hover{color:#0b7772}
+a:focus-visible,button:focus-visible{outline:3px solid #248580;outline-offset:4px;border-radius:3px}
+.wrapper{width:min(1060px,calc(100% - 56px));margin:0 auto}
+.site-header{position:sticky;top:0;z-index:10;background:rgba(247,248,250,.96);border-bottom:1px solid var(--line)}
+.header-inner{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.brand{font-size:16px;letter-spacing:.02em;font-weight:750;color:var(--ink);text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:24px;flex-wrap:wrap;align-items:center}
+nav a{font-size:14px;color:var(--muted);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--accent)}
+main{padding-bottom:45px}
+.hero{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(230px,.9fr);gap:50px;padding:66px 0 47px;align-items:start}
+.hero h1{font-family:var(--serif);font-weight:normal;font-size:clamp(46px,6vw,72px);line-height:1.03;letter-spacing:-.045em;margin:0 0 12px}
+.role{font-size:19px;line-height:1.45;margin:0;color:var(--muted)}
+.hero .affiliation{font-size:16px;color:var(--muted);margin:5px 0 23px}
+.hero .intro{margin:23px 0 0;max-width:680px}
+.contact{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.contact a{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:7px 14px;font-weight:600;font-size:14px;text-decoration:none;border-radius:6px;border:1px solid #bfcfd1;background:var(--paper)}
+.contact a.primary{color:white;background:var(--accent);border-color:var(--accent)}
+.contact a.primary:hover{background:var(--accent-dark)}
+.research-panel{border-left:3px solid var(--accent);padding:6px 0 8px 23px;margin-top:13px}
+.research-panel h2{font-size:15px;font-weight:700;margin:0 0 12px}
+.research-panel ul{margin:0;padding:0;list-style:none}
+.research-panel li{font-size:14px;padding:6px 0;line-height:1.5;color:var(--muted)}
+.section{padding:35px 0 39px;border-top:1px solid var(--line)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:22px}
+.section-heading h2{font-family:var(--serif);font-weight:normal;font-size:32px;line-height:1.15;letter-spacing:-.025em;margin:0}
+.section-heading a{font-size:14px;font-weight:600;white-space:nowrap}
+.pub-list{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:0 22px}
+.pub{display:grid;grid-template-columns:63px minmax(0,1fr);gap:15px;padding:21px 0;border-bottom:1px solid var(--line)}
+.pub:last-child{border:0}
+.pub-year{font-size:14px;color:var(--muted);font-weight:600;padding-top:3px;font-variant-numeric:tabular-nums}
+.pub h3{font-size:16px;line-height:1.45;letter-spacing:-.008em;margin:0 0 7px;font-weight:700}
+.pub h3 a{color:var(--ink);text-decoration:none}
+.pub h3 a:hover{color:var(--accent);text-decoration:underline}
+.pub .venue{font-size:14px;color:var(--muted);margin:0 0 8px}
+.pub .meta{display:flex;flex-wrap:wrap;gap:6px 13px;align-items:center;line-height:1.4;font-size:13px}
+.pub .meta a{font-weight:600}
+.tag{padding:3px 8px;border-radius:4px;background:var(--soft);color:var(--accent-dark);font-weight:600;font-size:12px}
+.note{font-size:13px;color:var(--muted);margin:13px 0 0}
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+.project{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:22px}
+.project .project-type{font-size:13px;color:var(--accent-dark);font-weight:650;margin:0 0 7px}
+.project h3{font-size:18px;line-height:1.35;margin:0 0 10px}
+.project p{font-size:15px;margin:0 0 12px;color:var(--muted)}
+.project a{font-size:14px;font-weight:600}
+.timeline{list-style:none;padding:0;margin:0}
+.timeline li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px;padding:15px 0;border-bottom:1px solid var(--line)}
+.timeline li:first-child{padding-top:0}
+.timeline li:last-child{border-bottom:0;padding-bottom:0}
+.timeline time{font-size:14px;font-weight:600;color:var(--muted)}
+.timeline h3{margin:0;font-size:16px;line-height:1.45}
+.timeline p{font-size:14px;margin:4px 0 0;color:var(--muted)}
+.awards{list-style:none;margin:0;padding:0}
+.awards li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:20px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.awards li:last-child{border-bottom:0}
+.awards time{color:var(--muted);font-weight:600}
+footer{border-top:1px solid var(--line);padding:26px 0 34px;color:var(--muted);font-size:13px}
+.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){
+ .wrapper{width:calc(100% - 36px)}
+ .site-header{position:relative}
+ .header-inner{padding:13px 0;align-items:flex-start;flex-direction:column;gap:8px}
+ nav{gap:10px 18px}
+ html{scroll-padding-top:16px}
+ .hero{grid-template-columns:1fr;gap:25px;padding:40px 0 32px}
+ .research-panel{margin:0}
+ .research-panel li{padding:4px 0}
+ .section{padding:28px 0}
+ .section-heading h2{font-size:28px}
+ .projects{grid-template-columns:1fr}
+ .pub-list{padding:0 15px}
+ .pub{grid-template-columns:1fr;gap:3px;padding:17px 0}
+ .timeline li{grid-template-columns:1fr;gap:3px}
+ .awards li{grid-template-columns:1fr;gap:2px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrapper header-inner">
+    <a class="brand" href="#about">Xindi Tong</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#publications">Publications</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+    </nav>
+  </div>
+</header>
+<main class="wrapper">
+  <section class="hero" id="about" aria-labelledby="name">
+    <div>
+      <h1 id="name">Xindi Tong</h1>
+      <p class="role">Ph.D. Student in Computing and Data Science</p>
+      <p class="affiliation">Nanyang Technological University (NTU) · Singapore</p>
+      <div class="contact">
+        <a class="primary" href="https://scholar.google.com/citations?user=DaPqrEAAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a>
+        <a href="https://github.com/phptong">GitHub</a>
+        <a href="mailto:to0002di@e.ntu.edu.sg">Email</a>
+      </div>
+      <p class="intro">I am a Ph.D. student at the College of Computing and Data Science, Nanyang Technological University. My research interests include optimization, large language models, machine learning, AI agents, and parameter-efficient fine-tuning (PEFT). My previous research also includes machine unlearning and privacy-preserving machine learning.</p>
+      <p class="intro">My previous research spans minimax resource allocation, learning to optimize, machine unlearning, and applied machine learning. I received my M.Sc. in Artificial Intelligence from NTU and my B.Sc. in Mathematics and Information Engineering (First Class Honours) from The Chinese University of Hong Kong.</p>
+    </div>
+    <aside class="research-panel" aria-labelledby="research-title">
+      <h2 id="research-title">Research interests</h2>
+      <ul>
+        <li>Optimization</li>
+        <li>Large Language Models</li>
+        <li>Machine Learning</li>
+        <li>AI Agents</li>
+        <li>Parameter-Efficient Fine-Tuning</li>
+      </ul>
+    </aside>
+  </section>
+
+  <section class="section" id="publications" aria-labelledby="pub-heading">
+    <div class="section-heading"><h2 id="pub-heading">Selected Publications &amp; Research Outputs</h2><a href="https://scholar.google.com/citations?user=DaPqrEAAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar ↗</a></div>
+    <div class="pub-list">
+      <article class="pub">
+        <div class="pub-year">2026</div>
+        <div><h3><a href="https://doi.org/10.1109/JSTSP.2026.3753083">Adversarial Water-Filling: Theory, Algorithms, and a Domain-Specific Wireless Foundation Model</a></h3>
+          <p class="venue">IEEE Journal of Selected Topics in Signal Processing (JSTSP)</p><div class="meta"><span class="tag">First author</span><a href="https://doi.org/10.1109/JSTSP.2026.3753083">DOI</a></div></div>
+      </article>
+      <article class="pub">
+        <div class="pub-year">2026</div>
+        <div><h3><a href="https://doi.org/10.1145/3820441.382122">WebGate: Browser-Native Edge Gateway for Local and Remote LLMs</a></h3>
+          <p class="venue">APNet 2026 · Poster abstract</p><div class="meta"><span class="tag">First author</span><a href="https://doi.org/10.1145/3820441.382122">DOI</a></div></div>
+      </article>
+      <article class="pub">
+        <div class="pub-year">2026</div>
+        <div><h3><a href="https://patents.google.com/patent/US12608081B2/en">A Gaze-Based Interaction Adaptation Algorithm and the Method Thereof</a></h3>
+          <p class="venue">Granted U.S. Patent · US 12,608,081 B2</p><div class="meta"><span class="tag">Second inventor</span><a href="https://patents.google.com/patent/US12608081B2/en">Patent</a></div></div>
+      </article>
+      <article class="pub">
+        <div class="pub-year">2026</div>
+        <div><h3><a href="https://doi.org/10.48550/arXiv.2601.16510">Learning to Optimize by Differentiable Programming</a></h3>
+          <p class="venue">arXiv · Preprint</p><div class="meta"><span>Second author</span><a href="https://doi.org/10.48550/arXiv.2601.16510">arXiv</a></div></div>
+      </article>
+      <article class="pub">
+        <div class="pub-year">2025</div>
+        <div><h3><a href="https://doi.org/10.1109/GLOBECOM59602.2025.11431985">Adversarial Water-Filling: Minimax Resource Allocation Optimization with Proximal Decomposition in Open RAN</a></h3>
+          <p class="venue">IEEE Global Communications Conference (GLOBECOM)</p><div class="meta"><span class="tag">First author</span><a href="https://doi.org/10.1109/GLOBECOM59602.2025.11431985">DOI</a></div></div>
+      </article>
+      <article class="pub">
+        <div class="pub-year">2025</div>
+        <div><h3><a href="https://doi.org/10.1109/TIFS.2025.3636788">Certifying the Right to Be Forgotten: Primal–Dual Optimization for Sample and Label Unlearning in Vertical Federated Learning</a></h3>
+          <p class="venue">IEEE Transactions on Information Forensics and Security (TIFS)</p><div class="meta"><span>Second author</span><a href="https://doi.org/10.1109/TIFS.2025.3636788">DOI</a></div></div>
+      </article>
+      <article class="pub">
+        <div class="pub-year">2025</div>
+        <div><h3><a href="https://doi.org/10.1007/978-981-95-0014-7_12">T3: A Novel Zero-shot Transfer Learning Framework Iteratively Training on an Assistant Task for a Target Task</a></h3>
+          <p class="venue">International Conference on Intelligent Computing (ICIC)</p><div class="meta"><span class="tag">First author</span><a href="https://doi.org/10.1007/978-981-95-0014-7_12">DOI</a></div></div>
+      </article>
+      <article class="pub">
+        <div class="pub-year">2024</div>
+        <div><h3><a href="https://doi.org/10.1109/BigData62323.2024.10825236">Efficient Federated Unlearning with Adaptive Differential Privacy Preservation</a></h3>
+          <p class="venue">IEEE International Conference on Big Data</p><div class="meta"><span>Second author</span><a href="https://doi.org/10.1109/BigData62323.2024.10825236">DOI</a></div></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="projects" aria-labelledby="projects-heading">
+    <div class="section-heading"><h2 id="projects-heading">Selected Projects</h2></div>
+    <div class="projects">
+      <article class="project">
+        <p class="project-type">Kaggle · 2026</p>
+        <h3>NVIDIA Nemotron Model Reasoning Challenge</h3>
+        <p>Fine-tuned a Nemotron reasoning model using LoRA on community-shared training data and evaluated its reasoning performance. Compared higher-rank LoRA with SVD-based rank reduction against directly trained low-rank adapters to study parameter efficiency.</p>
+      </article>
+      <article class="project">
+        <p class="project-type">APNet 2026 · Poster abstract</p>
+        <h3>WebGate</h3>
+        <p>Extended a browser-extension LLM gateway into a standalone web application supporting in-browser inference with WebLLM/WebGPU and local model access through Flask and Ollama.</p>
+        <a href="https://doi.org/10.1145/3820441.382122">Publication ↗</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="education" aria-labelledby="edu-heading">
+    <div class="section-heading"><h2 id="edu-heading">Education</h2></div>
+    <ul class="timeline">
+      <li><time>Jan 2025 – Present</time><div><h3>Nanyang Technological University, Singapore</h3><p>Ph.D. in Computing and Data Science · College of Computing and Data Science</p></div></li>
+      <li><time>Aug 2023 – Jan 2025</time><div><h3>Nanyang Technological University, Singapore</h3><p>M.Sc. in Artificial Intelligence</p></div></li>
+      <li><time>Aug 2019 – Jun 2023</time><div><h3>The Chinese University of Hong Kong</h3><p>B.Sc. in Mathematics and Information Engineering · First Class Honours</p></div></li>
+    </ul>
+  </section>
+
+  <section class="section" id="experience" aria-labelledby="exp-heading">
+    <div class="section-heading"><h2 id="exp-heading">Research &amp; Internship Experience</h2></div>
+    <ul class="timeline">
+      <li><time>Jan – Dec 2024</time><div><h3>Yangtze Delta Region Institute of Tsinghua University, Zhejiang</h3><p>Conducted LLM performance evaluation, literature review, and dataset curation for text summarization and mind-map generation. This research led to <a href="https://doi.org/10.1007/978-981-95-0014-7_12">T3</a>, a zero-shot transfer learning framework published at ICIC 2025 (first author).</p></div></li>
+      <li><time>Dec 2023 – Jan 2024</time><div><h3>CPII Laboratory — Eye-Tracking Adaptation</h3><p>Supervisor: Prof. Yuen Yan Chan. Analyzed gaze data and developed a DNN for gaze-point prediction; contributed to a granted U.S. patent.</p></div></li>
+      <li><time>Apr 2022 – Aug 2023</time><div><h3>AIphotonics Limited</h3><p>Real-time human detection and tracking, pose recognition, and radar–camera spatial alignment.</p></div></li>
+      <li><time>May – Aug 2022</time><div><h3>CUHK Summer Research Internship — Multi-reference Alignment</h3><p>Supervisor: Prof. Anthony Man-Cho So. Evaluated bispectrum inversion and expectation maximization on large-scale datasets.</p></div></li>
+      <li><time>May – Aug 2021</time><div><h3>CUHK Summer Research Internship — Live Video Upstreaming</h3><p>Supervisor: Prof. Yiu-Bun Lee. Developed simulation and bitrate-adaptation methods for live video upstreaming.</p></div></li>
+    </ul>
+  </section>
+
+  <section class="section" id="awards" aria-labelledby="awards-heading">
+    <div class="section-heading"><h2 id="awards-heading">Awards &amp; Honours</h2></div>
+    <ul class="awards">
+      <li><time>2025 – Present</time><span>NTU Research Scholarship</span></li>
+      <li><time>2020–2022</time><span>Elite Stream Scholarship, Faculty of Engineering, CUHK (awarded three times)</span></li>
+      <li><time>2021</time><span>Hitachi (Hong Kong) Ltd Scholarship</span></li>
+      <li><time>2020</time><span>Class Scholarship, Chung Chi College, CUHK</span></li>
+      <li><time>2020</time><span>Dean’s List</span></li>
+    </ul>
+  </section>
+</main>
+<footer>
+  <div class="wrapper footer-inner"><span>© 2026 Xindi Tong</span><span><a href="mailto:to0002di@e.ntu.edu.sg">Contact</a> · <a href="#about">Back to top ↑</a></span></div>
+</footer>
+</body>
+</html>
